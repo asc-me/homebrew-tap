@@ -10,8 +10,8 @@ class Gban < Formula
 
   desc "Graphban client for the human at a terminal"
   homepage "https://github.com/asc-me/graphban"
-  url "https://files.pythonhosted.org/packages/bf/a7/54f75fb959fb6df11a3e81890f1e5e3f741309cad00a783b362e8dfd44a7/graphban_cli-0.8.40.tar.gz"
-  sha256 "b2a3a3fee5ccd0ef276eb6caf76dcf2a59316f8c32d4622566de7fd8bf759923"
+  url "https://files.pythonhosted.org/packages/27/83/5469f05e9912e26106e1ccb273b5793466b61aad3c543171633eccaa2ca3/graphban_cli-0.8.41.tar.gz"
+  sha256 "964852052a044d37a4840ad12843c1fefdae157b394b67bd786c0afe59bffc02"
   license "Apache-2.0"
 
   depends_on "python@3.12"
